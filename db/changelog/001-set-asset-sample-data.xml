@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <changeSet id="update-asset-sample-data" author="opstech ops">
+        <comment>Set SAMPLE_DATA to '123' for one ASSET by ID.</comment>
+        <sql><![CDATA[
+-- expect-rows: 1
+UPDATE ASSET
+SET SAMPLE_DATA = '123'
+WHERE ID = '00000117-0003-4000-8000-000000000000';
+        ]]></sql>
+    </changeSet>
+
+</databaseChangeLog>
